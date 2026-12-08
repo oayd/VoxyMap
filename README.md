@@ -19,6 +19,23 @@
   - Normalizes modded surface rules (Terralith, Regions Unexplored, Biomes We've Gone, Lithostitched) for accurate Voxy SeedGen biome colors.
   - Automatically pinpoints and bypasses drifting compiled density nodes so Voxy SeedGen can keep its fast compiled terrain generator active.
 
+## Gallery
+
+<p align="center">
+  <img src="assets/gallery/voxymap_worldmap.png" alt="Full 16,384 x 16,384 Xaero's World Map filled by VoxyMap" width="760" /><br/>
+  <em>Full 16,384 × 16,384 block Xaero's World Map filled from Voxy LODs</em>
+</p>
+
+<p align="center">
+  <img src="assets/gallery/voxymap_settings.png" alt="VoxyMap In-Game Configuration Screen" width="760" /><br/>
+  <em>In-game Configuration Screen (Mods → VoxyMap → Config)</em>
+</p>
+
+<p align="center">
+  <img src="assets/gallery/voxymap_clear_cache.png" alt="VoxyMap Per-World Cache Reset Screen" width="760" /><br/>
+  <em>Per-World Map Cache Reset Screen</em>
+</p>
+
 ## Requirements & Tested Versions
 
 - **Minecraft:** `1.21.1`
