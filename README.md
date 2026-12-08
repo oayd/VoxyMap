@@ -61,6 +61,12 @@ python build.py
 
 The compiled jar is output to `dist/voxymap-neoforge-1.21.1-1.0.0.jar`.
 
+## Downloads & Verification
+
+- **Release JAR:** `dist/voxymap-neoforge-1.21.1-1.0.0.jar`
+- **SHA-256:** `11fc508eca84d8a8777d3990eeb54e1acd491b20681b38ef41c8bceff3ad9737`
+- **VirusTotal Scan:** [0/64 Clean Report](https://www.virustotal.com/gui/file/11fc508eca84d8a8777d3990eeb54e1acd491b20681b38ef41c8bceff3ad9737)
+
 ## License
 
 Licensed under the [MIT License](LICENSE).
