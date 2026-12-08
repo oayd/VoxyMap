@@ -1,0 +1,6 @@
+build/
+dist/*.tmp
+*.class
+.idea/
+.vscode/
+__pycache__/

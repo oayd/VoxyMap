@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="voxymap"
+version="1.0.0"
+displayName="VoxyMap"
+logoFile="icon.png"
+description='''Bridges Voxy & Voxy SeedGen LOD terrain directly into Xaero's World Map with live streaming, multi-threaded cached backfill, smart skip tracking, and per-world cache management.'''
+
+[[mixins]]
+config="voxymap.mixins.json"
+
+[[dependencies.voxymap]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.voxymap]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="CLIENT"

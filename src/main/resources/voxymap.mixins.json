@@ -1,0 +1,19 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.voxymap.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "VoxyChunkWriterMixin",
+    "BiomeSurfacesMixin",
+    "DensityCompilerMixin",
+    "LodNoiseContextMixin",
+    "XaeroMapDimensionMixin",
+    "XaeroMapProcessorMixin",
+    "XaeroTextureUploaderMixin",
+    "XaeroMapSaveLoadMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
